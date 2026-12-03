@@ -6,14 +6,15 @@
 👨🏾‍💻 _**Who am I?**_
 I am a back-end/full-stack software engineer interested in applying my skills to innovatively solve problems and create products/provide services that enhance others' lives.
 
-🌱 _**I'm currently working on**_ 
-* exploring new technologies, languages, and frameworks
-* maintaining and improving my technical skills through the development of personal projects and practicing data structures, algorithms, and system design concepts
+🌱 _**I'm currently working on**_
+* solving hard technical and product problems for individuals and businesses
 * networking and collaborating with other developers
+* maintaining and improving my technical skills through the development of personal projects and doing a lot of reading (+ applying learnings from said reading)
+* exploring new technologies, languages, frameworks, and tools to keep up with the rapidly changing tech space
 
 ## _What's next?_
 
-➡️ I'm always seeking opportunities to challenge myself and grow both personally and professionally. I'm confident that my attitude, skills, and mindset will be an asset to any team I may work with. If you need an experienced back-end/full-stack developer with a strong work ethic, look no further! :)
+➡️ I'm always seeking opportunities to challenge myself and grow both personally and professionally. I'm confident that my attitude, skills, and mindset will be an asset to any team I may work with. If you need an experienced backend and full-stack software engineer with a strong work ethic, look no further! :)
 
 📬 **The best way to contact me** is through [LinkedIn](https://www.linkedin.com/in/charankarthik)
 <br /> OR **via email:** secharank "at" gmail "dot" com
