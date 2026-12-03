@@ -9,7 +9,7 @@ I am a back-end/full-stack software engineer interested in applying my skills to
 🌱 _**I'm currently working on**_
 * solving hard technical and product problems for individuals and businesses
 * networking and collaborating with other developers
-* maintaining and improving my technical skills through the development of personal projects and doing a lot of reading (+ applying learnings from said reading)
+* maintaining and improving my technical skills through the development of personal projects
 * exploring new technologies, languages, frameworks, and tools to keep up with the rapidly changing tech space
 
 ## _What's next?_
